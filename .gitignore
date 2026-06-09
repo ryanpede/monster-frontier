@@ -1,0 +1,20 @@
+# Roblox Studio
+*.rbxl.lock
+*.rbxm.lock
+
+# Rojo build output
+/build/
+/out/
+
+# Node (if using Rojo toolchain)
+node_modules/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / local only
+*.log
+.env
+.env.*
